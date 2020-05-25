@@ -1,4 +1,4 @@
-Steps:
-* 1
-* 2
-* 3
+## Prerequisites
+## Quick/first start
+## Configuration
+## Starting/stopping the services
