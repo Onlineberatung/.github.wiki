@@ -19,12 +19,12 @@ After your are finished with the step before and everything runs fine, run these
 1. Open your command line / terminal / bash
 2. Navigate to the project folder
 3. Run `npm install`
-4. To
+4. After starting the backend set the [masterkey](//TODO LINK TO BE DOCU) for agency- and userService:
+   - **initial setup** override username and password in masterkey.js by your [local technical user in keycloak](//TODO LINK TO BE DOCU)  
+   - **set masterkey** by running `npm run mk`
+5. To
    - **start** the development environment run `npm start`
    - **build** the code for production use run `npm build`
-
-### Set Masterkey
-//TODO
 
 ## Build
 
