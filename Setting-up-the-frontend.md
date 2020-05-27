@@ -82,3 +82,20 @@ We compile the CSS stylesheets with a SASS compiler. We use the [BEM](http://get
 - `/src/resources` holds global resources: JavaScript, TypeScript, SASS/CSS and other files
 - `/src/components` holds reusable components and the corresponding resource files
 - `/test` is where we put automated tests for Travis CI
+
+## Handlebars
+
+Biotope comes with Handlebars for templating and demonstrating different component scenarios.
+
+### Handlebar Helpers
+
+- `{{> partial}}` - include a handlebars partial. Partials are automatically created from components and partial folders. The partials can be _.hbs or _.html. Example: For the file components/foldername/handlebarsfile.html use the partial identifier foldername/handlebarsfile.
+- `{{bioInclude 'partial'}}` - custom partial helper, allows the use of json data as files or a string
+- `{{bioDef variable 'default value'}}` - set a default value for a variable
+- `{{bioText count max}}` - a filler text with a variable count of letters and an added variance (max)
+- `{{bioImg width height src}}` - creates the image src path for generated assets. This helper only creates the path and the image itself. Example: {{bioImg 300 400 srcName.jpg}} gets to '\_assets/generated/srcName_300x400.jpg'
+- `{{#bioCompare left, operator, right, options}}` – block helper to compare two values (left, right) with a variable operator.
+- `{{bioMath left, operator, right, options}}` – allows math operations between two values (left, right) and a variable operator. Example: {{bioMath 10 '+' 15}} returns 25
+- `{{bioCode content}}` – defines a code block to allow curly brackets for other frameworks. Use with {{{{code}}}} {{{{/code}}}} (4 curly brackets for literal string contents)
+- `{{bioStringify object}}` – Convert a JSON/JavaScript Object into a string for debugging
+- `{{bioParseJSON data options}}` – block helper to parse a String to JSON for debugging
