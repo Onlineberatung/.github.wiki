@@ -14,6 +14,17 @@
 
 ## Starting
 
+After your are finished with the step before and everything runs fine, run these steps to get your project on the road.
+
+1. Open your command line / terminal / bash
+2. Navigate to the project folder
+3. Run `npm install`
+4. To
+   - **start** the development environment run `npm start`
+   - **build** the code for production use run `npm build`
+
 ### Set Masterkey
+//TODO
 
 ## Browsermatrix
+//TODO
