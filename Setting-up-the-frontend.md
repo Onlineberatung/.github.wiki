@@ -30,5 +30,44 @@ After your are finished with the step before and everything runs fine, run these
 
 run the boilerplate with `npm run build` If everything is correct, you will find a build version of your code in the dist directory. This contains among others a min and concat version of your js and css files
 
-## Browsermatrix
-//TODO
+## Custom Configuration
+
+How to set up your personal boilerplate, with dependencies you really need.
+
+### projectConfig.json
+
+This file lets you enable and disable certain tasks as well as specify additional resource folders.
+
+**resource folders**
+To add additional resource folders, create the folders and add the paths to the global.resources array.
+The path needs to be prepended with a "/" and relative to the src folder.
+The default resource folder is "/resources"
+
+**component folders**
+To add additional component folders, create the folders and add the paths to the global.components array.
+The path needs to be prepended with a "/" and relative to the src folder.
+The default components folder is "/components"
+If an additinal component folder is added create an additional resource Folder since every components folder nees its own corresponding resource folder.
+
+**tasks**
+To disable certain tasks, simply set the specific task to false.
+At the moment the tasks that can be disabled are: "linting", "iconfont", "handlebars", "uglify", "cleanCss", "favicons", "cssStats".
+Per default all tasks are enabled.
+
+**uglifyExceptions**
+You can add files which should not be uglified during the uglify task (e.g. files that are already uglified)
+
+**externalResources**
+Add file paths of files that are needed for the build package. The path must be relative to each package inside node_modules.
+
+## Patterns
+
+We use different boilerplates to keep our code structure as homogeneous as possible.
+
+### JavaScript / TypeScript
+
+We also provide the possibility to compile to ES5 or ES6. Depending on the projects browser matrix.
+
+### CSS / SASS
+
+We compile the CSS stylesheets with a SASS compiler. We use the [BEM](http://getbem.com/naming/) methodology to ensure that the component based approach is also reflected in the css (sass) code we write.
