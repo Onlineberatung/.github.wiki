@@ -26,5 +26,9 @@ After your are finished with the step before and everything runs fine, run these
 ### Set Masterkey
 //TODO
 
+## Build
+
+run the boilerplate with npm run build If everything is correct, you will find a build version of your code in the dist directory. This contains among others a min and concat version of your js and css files
+
 ## Browsermatrix
 //TODO
