@@ -71,3 +71,14 @@ We also provide the possibility to compile to ES5 or ES6. Depending on the proje
 ### CSS / SASS
 
 We compile the CSS stylesheets with a SASS compiler. We use the [BEM](http://getbem.com/naming/) methodology to ensure that the component based approach is also reflected in the css (sass) code we write.
+
+### Folder structure
+
+- `/src` is where all of the actual frontend code is stored
+- `/src/_assets` holds static placeholder files like images, audio- and video files.
+- `/src/_mock` holds files that would be generated dynamically by the cms implementing the frontend and not explicitly corresponding to a component
+- `/src/_config` holds the js configuration file
+- `/src/pages` holds the base html files to create the index preview
+- `/src/resources` holds global resources: JavaScript, TypeScript, SASS/CSS and other files
+- `/src/components` holds reusable components and the corresponding resource files
+- `/test` is where we put automated tests for Travis CI
