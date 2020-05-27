@@ -4,7 +4,7 @@
 
 This is the repository containing all frontend logic for the Caritas Online Beratung.
 
-In the [wiki](https://github.com/CaritasDeutschland/.github/wiki/Onlineberatung) you'll information for setting up and running the project.
+In the [wiki](https://github.com/CaritasDeutschland/.github/wiki/Online-Beratung) you'll information for setting up and running the project.
 
 ## License
 
