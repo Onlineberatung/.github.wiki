@@ -8,7 +8,7 @@ In der Environment-Datei für Keycloak (``./Keycloak/Keycloak.env``) muss der Ho
 
 ``KEYCLOAK_HOSTNAME=<hostname>``
 
-Hostname für lokale Entwicklung: caritas.local
+Hostname für lokale Entwicklung: ❌onlineberatung.local
 
 ### MariaDB Config anpassen
 Im Ordner ./MariaDB/config/ befindet sich die Datei config-file.cnf
@@ -24,21 +24,21 @@ In der nginx-Konfiguration muss der server_name in den folgenden Dateien auf den
 
 ``server_name <hostname>;``
 
-Hostname für lokale Entwicklung: caritas.local
+Hostname für lokale Entwicklung: ❌onlineberatung.local
 
 ### Nosqlclient-Konfiguration anpassen
 In der Environment-Datei für den Nosqlclient (``./Nosqlclient/Nosqlclient.env``) muss der Hostname festgelegt werden:
 
 ``ROOT_URL=<hostname>:3001``
 
-Hostname für lokale Entwicklung: caritas.local
+Hostname für lokale Entwicklung: ❌onlineberatung.local
 
 ### Rocket.Chat-Konfiguration anpassen
 In der Environment-Datei für den Rocket.Chat (``./Rocket.Chat/Rocket.Chat.env``) muss der Hostname festgelegt werden:
 
 ``ROOT_URL=<hostname>:3000``
 
-Hostname für lokale Entwicklung: caritas.local
+Hostname für lokale Entwicklung: ❌onlineberatung.local
 
 ### UserService-Konfiguration anpassen
 In der Environment-Datei für den UserService (``./UserService/UserService.env``) muss der Hostname für Keycloak und die Rocket.Chat-API festgelegt werden:
@@ -46,36 +46,11 @@ In der Environment-Datei für den UserService (``./UserService/UserService.env``
 ``KEYCLOAK_AUTH_SERVER_URL=http(s)://<HOSTNAME>/auth``
 ``ROCKET_CHAT_API_URL=http(s)://<HOSTNAME>/api/v1``
 
-Damit die lokale Entwicklungsumgebung auch für die Frontend-Entwicklung, wo ein Node-Server lokal läuft, funktionert, muss zusätzlich noch folgende Environment-Variable gesetzt werden:
-
-``KEYCLOAK_CORS=true``
-
 ### MessageService-Konfiguration anpassen
 In der Environment-Datei für den MessageService (``./MessageService/MessageService.env``) muss der Hostname für Keycloak und die Rocket.Chat-API festgelegt werden:
 
 ``KEYCLOAK_AUTH_SERVER_URL=http(s)://nginx/auth``
 ``ROCKET_CHAT_API_URL=http(s)://<HOSTNAME>/api/v1``
-
-Damit die lokale Entwicklungsumgebung auch für die Frontend-Entwicklung, wo ein Node-Server lokal läuft, funktionert, muss zusätzlich noch folgende Environment-Variable In der Environment-Datei für den AgencyService (``./AgencyService/AgencyService.env``) gesetzt werden:
-
-``KEYCLOAK_CORS=true``
-
-### AgencyService-Konfiguration anpassen
-
-Damit die lokale Entwicklungsumgebung auch für die Frontend-Entwicklung, wo ein Node-Server lokal läuft, funktionert, muss folgende Environment-Variable gesetzt werden:
-
-``KEYCLOAK_CORS=true``
-
-___
-
-### Frontend-Konfiguration anpassen (optional)
-Diese Konfiguration ist nur notwendig, sofern man beim Frontend nicht den Docker-Container, sondern lokale Dateien, verwenden möchte.
-
-Hierzu muss in der docker-compose.yml des Backends ein zusätzliches Volume für den Frontend-Container definiert werden (zusätzliche unter "volumes:"):
-
-``- <LOKALER_ORDNER>:/usr/share/nginx/html``
-
-Die Fronted-Dateien müssen dann in den lokalen Ordner gelegt werden und werden dann anstelle der Frontend-Dateien im Container ausgeliefert.
 
 ### Alle Services starten
 Gestartet werden alle Services mit folgendem Befehl im (Haupt-)Verzeichnis, wo die Datei *docker-compose.yml* liegt: *docker-compose up -d* (ohne -d um die Log-Ausgabe im Terminal anzuzeigen).
@@ -97,7 +72,6 @@ Die Rocket.Chat-Datenbank und der zugehörige Benutzer müssen mit folgendem Bef
 Initiale Admin-Benutzerdaten: admin/admin (ADMIN_USER/ADMIN_PASSWORD)
 
 ### LDAP Konfigurieren
-
 **Hinweis:** Beim ersten Start auf einem Linux-System gab es ein Problem mit dem Verzeichnis ``./OpenLDAP/slap.d``. Dieses hatte die falschen Benutzerrechte. Die Rechte müssen entsprechend geändert werden oder der Ordner neu angelegt werden. Danach kann der Container gestartet werden:
 
 ``docker start openldap``
@@ -125,14 +99,14 @@ Dazu wird folgendes Kommando ausgeführt:
 Aufgrund der Natur der Anwendung werden hohe Anforderungen an die Sicherheit der Daten gestellt.
 Für OpenLDAP bedeutet dies, dass wir die Verschlüsselung der Passwörter aktivieren müssen.
 
-Diese Schritte wurden in folgende Datei ausgelagert: openLDAPConfig.md
+Diese Schritte wurden in folgende Datei ausgelagert: ⚠️⚠️⚠️⚠️openLDAPConfig.md
 
 ### MariaDB Config zurücksetzen
 Die oben gemachten Änderungen an der Zeitzohnenkonfiguration zurücksetzen.
 
 ### Restart aller Services
 Restart aller Services durch *docker-compose restart*
-
+⚠️⚠️⚠️⚠️
 ## Erste Benutzung
 Damit ist die Einrichtung abgeschlossen.
 Die erste Benutzung inkl. der dafür benötigten URLs wurde hier beschrieben: firstuse.md
