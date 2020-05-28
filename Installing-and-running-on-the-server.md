@@ -30,5 +30,6 @@ MAIL_SERVICE_VERSION=master-12
 ```
 
 ## First start
+* ❌[First Start](https://github.com/CaritasDeutschland/.github/wiki/First-start)
 ## Configuration
 ## Starting/stopping the services
