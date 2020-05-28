@@ -51,5 +51,8 @@ Andernfalls muss in der ```docker-compose.yml``` lediglich die ```<image_server_
 ## First start
 * ❌[First Start](https://github.com/CaritasDeutschland/.github/wiki/First-start)
 ## Configuration
+⚠️
 ## Starting/stopping the services
+⚠️
 ## Docker-Image lokal bauen
+⚠️⚠️⚠️
