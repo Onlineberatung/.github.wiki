@@ -48,6 +48,30 @@ Sollte keine Docker Registry verfügbar sein müssen die Services zuerst ❌[lok
 ```
 Andernfalls muss in der ```docker-compose.yml``` lediglich die ```<image_server_url>``` mit der URL zur Registry ersetzt werden, der Imagename wird dann durch die jeweiligen Variablen aus Datei ```.env``` ersetzt.
 
+### UserService-Konfiguration anpassen
+ℹ️ Damit die lokale Entwicklungsumgebung auch für die Frontend-Entwicklung, wo ein Node-Server lokal läuft, funktionert, muss zusätzlich noch folgende Environment-Variable gesetzt werden:
+
+``KEYCLOAK_CORS=true``
+
+### MessageService-Konfiguration anpassen
+ℹ️ Damit die lokale Entwicklungsumgebung auch für die Frontend-Entwicklung, wo ein Node-Server lokal läuft, funktionert, muss zusätzlich noch folgende Environment-Variable In der Environment-Datei für den AgencyService (``./AgencyService/AgencyService.env``) gesetzt werden:
+
+``KEYCLOAK_CORS=true``
+
+### AgencyService-Konfiguration anpassen
+ℹ️ Damit die lokale Entwicklungsumgebung auch für die Frontend-Entwicklung, wo ein Node-Server lokal läuft, funktionert, muss folgende Environment-Variable gesetzt werden:
+
+``KEYCLOAK_CORS=true``
+
+### _optional_: Frontend-Konfiguration anpassen
+Diese Konfiguration ist nur notwendig, sofern man beim Frontend nicht den Docker-Container, sondern lokale Dateien, verwenden möchte.
+
+Hierzu muss in der ``docker-compose.yml`` des Backends ein zusätzliches Volume für den Frontend-Container definiert werden (zusätzlich unter "volumes:"):
+
+``- <LOKALER_ORDNER>:/usr/share/nginx/html``
+
+Die Fronted-Dateien müssen dann in den lokalen Ordner gelegt werden und werden dann anstelle der Frontend-Dateien im Container ausgeliefert.
+
 ## First start
 * ❌[First Start](https://github.com/CaritasDeutschland/.github/wiki/First-start)
 ## Configuration
