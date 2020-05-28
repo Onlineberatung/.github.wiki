@@ -18,6 +18,17 @@ Unter Windows in der Git-Bash:
 
 Anschließend werden die Artifactory Zugangsdaten abgefragt und für zukünftige Anfragen gespeichert.
 
+### Festlegen der Microservices-Service-Versionen
+In der Datei ```.env``` müssen die Versionen bzw. Tags für die eigenen Microservices angegeben werden, z.B.
+
+```
+USER_SERVICE_VERSION=master-19
+FRONTEND_VERSION=develop-39
+AGENCY_SERVICE_VERSION=master-7
+MESSAGE_SERVICE_VERSION=master-15
+MAIL_SERVICE_VERSION=master-12
+```
+
 ## First start
 ## Configuration
 ## Starting/stopping the services
