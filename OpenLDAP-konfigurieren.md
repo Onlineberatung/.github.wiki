@@ -1,3 +1,5 @@
+**moved to docusaurus**
+
 OpenLDAP speichert in der Grundkonfiguration Passwörter im Klartext. Dies muss über eine Konfigurationsänderung angepasst werden.
 
 *Hinweis:* Alle Konfigurationsdateien der folgenden Abschnitte sind im Container im Verzeichnis ```/cob-config``` zu finden.
