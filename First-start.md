@@ -1,6 +1,6 @@
 * auto-gen TOC:
 {:toc}
-## Erster Start
+
 Nachfolgende Schritte sind in Reihenfolge auszuführen.
 
 ### Keycloak Hostname festlegen
@@ -76,40 +76,17 @@ Initiale Admin-Benutzerdaten: admin/admin (ADMIN_USER/ADMIN_PASSWORD)
 
 ``docker start openldap``
 
-#### Struktur anlegen
-Die LDAP-Struktur muss angelegt werden.
-
-*Hinweis:* Im Gegensatz zur Konfiguration muss die LDAP-Struktur mit dem Admin-User angelegt werden.
-
-*ou-conf.ldif:*
-```
-dn: ou=cob,dc=caritas,dc=de
-objectClass: organizationalUnit
-ou: cob
-
-dn: ou=users,ou=cob,dc=caritas,dc=de
-objectClass: organizationalUnit
-ou: users
-```
-
-Dazu wird folgendes Kommando ausgeführt:
-```docker exec openldap bash -c "ldapadd -x -D "cn=admin,dc=caritas,dc=de" -w <PASSWORD_ADMIN_USER> -H ldap://localhost -f /cob-config/ou-conf.ldif"```
-
-#### Passwörter Verschlüsseln
-Aufgrund der Natur der Anwendung werden hohe Anforderungen an die Sicherheit der Daten gestellt.
-Für OpenLDAP bedeutet dies, dass wir die Verschlüsselung der Passwörter aktivieren müssen.
-
-Diese Schritte wurden in folgende Datei ausgelagert: ⚠️⚠️⚠️⚠️openLDAPConfig.md
+#### OpenLDAP konfigurieren
+* [OpenLDAP konfigurieren](https://github.com/CaritasDeutschland/.github/wiki/OpenLDAP-konfigurieren)
 
 ### MariaDB Config zurücksetzen
 Die oben gemachten Änderungen an der Zeitzohnenkonfiguration zurücksetzen.
 
 ### Restart aller Services
 Restart aller Services durch *docker-compose restart*
-⚠️⚠️⚠️⚠️
-## Erste Benutzung
-Damit ist die Einrichtung abgeschlossen.
-Die erste Benutzung inkl. der dafür benötigten URLs wurde hier beschrieben: firstuse.md
+
+### Configuration
+Damit ist der Start abgeschlossen - nun sollten die [Services konfiguriert](https://github.com/CaritasDeutschland/.github/wiki/Service-configuration) werden.
 
 ## Bekannte Fehler und deren Behebung
 In diesem Abschnitt werden die bekannten Fehler und deren Behebung beschrieben
