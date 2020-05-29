@@ -1,3 +1,5 @@
+**moved to docusaurus**
+
 ## Adressen
 Die einzelnen Komponenten sind unter folgenden Adressen erreichbar:
 
