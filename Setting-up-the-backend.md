@@ -29,6 +29,7 @@ Folgende Plugins sollte die IDE unterstützen und sollten daher installiert werd
 
 Zudem sollte beim Compiler Compliance Level Version 1.8.0 (OpenJDK) gewählt werden.
 
+## Pre-Configuration
 ### Festlegen der Microservices-Service-Versionen
 In der Datei ```.env``` müssen die Versionen bzw. Tags für die eigenen Microservices angegeben werden, z.B.
 
@@ -72,11 +73,17 @@ Hierzu muss in der ``docker-compose.yml`` des Backends ein zusätzliches Volume 
 
 Die Fronted-Dateien müssen dann in den lokalen Ordner gelegt werden und werden dann anstelle der Frontend-Dateien im Container ausgeliefert.
 
+### Dateiberechtigungen unter Linux einstellen
+* [Dateiberechtigungen (nur Linux)](https://github.com/CaritasDeutschland/.github/wiki/File-permissions)
+
 ## First start
 * ❌[First Start](https://github.com/CaritasDeutschland/.github/wiki/First-start)
+
 ## Configuration
-⚠️
+* ❌[Service configuration](https://github.com/CaritasDeutschland/.github/wiki/Service-configuration)
+
 ## Starting/stopping the services
-⚠️
+* ❌[Starting and stopping the services](https://github.com/CaritasDeutschland/.github/wiki/Starting-and-stopping-the-services)
+
 ## Docker-Image lokal bauen
-⚠️⚠️⚠️
+* ❌[Docker Images lokal bauen und einbinden](https://github.com/CaritasDeutschland/.github/wiki/Docker-Image-lokal-bauen-und-in-Docker-laden)
