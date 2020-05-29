@@ -23,10 +23,10 @@ Unter Windows in der Git-Bash:
 Anschließend werden die Artifactory Zugangsdaten abgefragt und für zukünftige Anfragen gespeichert.
 
 ### IDE
-Folgende Plugins sollte die IDE unterstützen und sollten daher installiert werden:
+Folgende Plugins sollten in der IDE installiert sein:
 * Lombok
 * Maven
-* _optional_: Codestyle Checker für Google Java Code Style (https://github.com/google/styleguide)
+* Codestyle Checker für Google Java Code Style (https://github.com/google/styleguide)
 
 Zudem sollte beim Compiler Compliance Level Version 1.8.0 (OpenJDK) gewählt werden.
 
