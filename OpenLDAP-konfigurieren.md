@@ -2,6 +2,8 @@ OpenLDAP speichert in der Grundkonfiguration Passwörter im Klartext. Dies muss 
 
 *Hinweis:* Alle Konfigurationsdateien der folgenden Abschnitte sind im Container im Verzeichnis ```/cob-config``` zu finden.
 
+*Hinweis:* Für die lokale Entwicklung können die Konfigurationsschritte optional übersprungen werden, in diesem Fall nur die Schritte unter dem Punkt _Struktur anlegen_ ausführen.
+
 ## Konfigurationsschritte
 
 *Hinweis:* Die Einstellung können nur über den Config-Benutzer und nicht über den Admin-Benutzer durchgeführt werden. Das Standard-Passwort des Config-Benutzers ist _config_.
@@ -54,7 +56,7 @@ Alle Befehle müssen im laufenden Docker-Container von OpenLDAP durchgeführt we
 
    ```ldapsearch -x -H ldap://localhost -D cn=admin,cn=config -w <PASSWORD CONFIG USER> -b cn=config "(objectClass=olcPpolicyConfig)" -LLL```
 
-## Struktur
+## Struktur anlegen
 Die LDAP-Strukur muss angelegt werden.
 
 *Hinweis:* Im Gegensatz zur Konfiguration muss die LDAP-Struktur mit dem Admin-User angelegt werden. Das Standard-Passwort des Admin-User ist _admin_.
