@@ -86,7 +86,7 @@ Die oben gemachten Änderungen an der Zeitzohnenkonfiguration zurücksetzen.
 Restart aller Services durch *docker-compose restart*
 
 ### Configuration
-Damit ist der Start abgeschlossen - nun sollten die [Services konfiguriert](https://github.com/CaritasDeutschland/.github/wiki/Service-configuration) werden.
+Damit ist der erste Start abgeschlossen - nun sollten die [Services konfiguriert](https://github.com/CaritasDeutschland/.github/wiki/Service-configuration) werden.
 
 ## Bekannte Fehler und deren Behebung
 In diesem Abschnitt werden die bekannten Fehler und deren Behebung beschrieben
