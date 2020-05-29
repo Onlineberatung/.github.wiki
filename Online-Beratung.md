@@ -1,7 +1,7 @@
 ## Project description
 
 ## Help and Documentation
-* [Installing and running on the server](https://github.com/CaritasDeutschland/.github/wiki/Install-and-run)
+* [Installing and running on the server](https://github.com/CaritasDeutschland/.github/wiki/Installing-and-running-on-the-server)
 * Setting up the [backend](https://github.com/CaritasDeutschland/.github/wiki/Setting-up-the-backend) and [frontend](https://github.com/CaritasDeutschland/.github/wiki/Setting-up-the-frontend) for development
 * [Component and API addresses](https://github.com/CaritasDeutschland/.github/wiki/Component-and-API-addresses)
 
