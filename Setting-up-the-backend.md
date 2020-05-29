@@ -1,7 +1,8 @@
 * auto-gen TOC:
 {:toc}
-❌
-Folgend werden die speziellen Voraussetzungen und Tools genannt welche für die lokale Entwicklung benötigt werden.
+
+Im Folgenden werden die speziellen Voraussetzungen und Tools genannt welche für die lokale Entwicklung benötigt werden.
+
 ## Voraussetzungen
 ### docker-compose
 Damit die ganze Umgebung mit ihren Abhängigkeiten richtig gestartet werden kann, wird Docker und Docker Compose vorausgesetzt.
