@@ -1,3 +1,5 @@
+**moved to docusaurus**
+
 Für manche Komponenten ist eine Ersteinrichtung erforderlich.
 Diese sind hier aufgeführt.
 
