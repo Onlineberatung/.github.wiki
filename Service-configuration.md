@@ -13,7 +13,7 @@ Menüpunkt _LDAP_, übernehmen:
 
 | Feld                           | Wert                                                          | Bemerkung                                                                                                |
 |--------------------------------|---------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| Basic Settings                 |                                                               |                                                                                                          |
+| **Basic Settings**                 |                                                               |                                                                                                          |
 | Enable                         | True                                                          |                                                                                                          |
 | Login Fallback                 | True                                                          | Wichtig, da sich der initiale Admin sich ansonsten nicht mehr einloggen kann, da nicht im LDAP vorhanden |
 | Find user after login          | False                                                         |                                                                                                          |
@@ -25,11 +25,11 @@ Menüpunkt _LDAP_, übernehmen:
 | Reject Unauthorized            | True                                                          |                                                                                                          |
 | Base DN                        | ou=users,ou=cob,dc=❌onlineberatung,dc=de                              |                                                                                                          |
 | Internal Log Level             | INFO                                                          |                                                                                                          |
-| Authentication                 |                                                               |                                                                                                          |
+| **Authentication                 **|                                                               |                                                                                                          |
 | Enable                         | True                                                          |                                                                                                          |
 | User DN                        | cn=admin,dc=❌onlineberatung,dc=de                                     |                                                                                                          |
 | Password                       | <PASSWORT>                                                    | → Standard-PW: admin                                                                                     |
-| Sync / Import                  |                                                               |                                                                                                          |
+| **Sync / Import**                  |                                                               |                                                                                                          |
 | Username Field                 | uid                                                           |                                                                                                          |
 | Unique Identifier Field        | objectGUID,ibm-entryUUID,GUID,dominoUNID,nsuniqueId,uidNumber |                                                                                                          |
 | Default Domain                 |                                                               |                                                                                                          |
@@ -38,17 +38,17 @@ Menüpunkt _LDAP_, übernehmen:
 | User Data Field Map            | {"cn":"name", "mail":"email"}                                 |                                                                                                          |
 | Sync User Avatar               | False                                                         |                                                                                                          |
 | Background Sync                | False                                                         |                                                                                                          |
-| Timeouts                       |                                                               |                                                                                                          |
+| **Timeouts**|                                                               |                                                                                                          |
 | Timeout (ms)                   | 60000                                                         |                                                                                                          |
 | Connection Timeout (ms)        | 1000                                                          |                                                                                                          |
 | Idle Timeout (ms)              | 1000                                                          |                                                                                                          |
-| User Search                    |                                                               |                                                                                                          |
+| **User Search**                    |                                                               |                                                                                                          |
 | Filter                         | (objectclass=*)                                               |                                                                                                          |
 | Scope                          | sub                                                           |                                                                                                          |
 | Search Field                   | uid,mail                                                      |                                                                                                          |
 | Search Page Size               | 250                                                           |                                                                                                          |
 | Search Limit Size              | 1000                                                          |                                                                                                          |
-| User Search (Group Validation) |                                                               |                                                                                                          |
+| **User Search (Group Validation)** |                                                               |                                                                                                          |
 | Enable LDAP User Group Filter  | False                                                         |                                                                                                          |
 
 ❌❌❌❌❌ HIER GEHT'S WEITER
