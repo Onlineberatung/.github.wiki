@@ -1,3 +1,5 @@
+**moved to docusaurus**
+
 ## Alle Services starten
 Gestartet werden alle Services mit folgendem Befehl im (Haupt-)Verzeichnis, wo die Datei *docker-compose.yml* liegt: *docker-compose up -d*  
 
